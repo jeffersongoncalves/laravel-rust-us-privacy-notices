@@ -2,6 +2,10 @@
 
 # Laravel Rust US Privacy Notices
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-us-privacy-notices?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-us-privacy-notices/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-us-privacy-notices/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-us-privacy-notices/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-us-privacy-notices?style=flat-square)](LICENSE.md)
+
 Privacy notices under the US state privacy laws for [Laravel for Rust](https://laravel.com/rust). Register each processing purpose with the [laravel-rust-us-privacy](https://github.com/jeffersongoncalves/laravel-rust-us-privacy) models it uses, and the crate gives you everything the notice must disclose:
 
 - the categories of personal data and the purposes;
